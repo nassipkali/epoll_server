@@ -1,0 +1,7 @@
+#!/bin/bash
+set -e
+
+systemctl daemon-reload
+systemctl enable myserver || true
+
+echo "Installation complete."
